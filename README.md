@@ -20,3 +20,27 @@ public class ClientAppPortretStudio {
         
     }
 }
+
+class Client
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+ */
+package portret.studio.clientappportretstudio;
+
+/**
+ *
+ * @author Doru
+ */
+public class Client {
+    public String name, eventtype;
+    public String status = "in progress";
+    // contructor Client
+    public Client(String nameClient, String eventtypeClient){
+        this.name = nameClient;
+        this.eventtype = eventtypeClient;
+        
+    }
+   public void finished(){
+       this.status ="finished";
+   }
